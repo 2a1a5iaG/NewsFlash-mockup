@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewsFlash — Mockup UI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- ENCABEZADO -->
+    <header class="page-header">
+      <div class="header-logo">📰 <span>NewsFlash</span></div>
+      <div class="header-info">
+        <p class="header-title">Mockup de Interfaz — Aplicación Móvil Android</p>
+        <p class="header-sub">Grupo HPMB01-G11 · Herramientas de Programación Móvil I · Politécnico Grancolombiano</p>
+      </div>
+    </header>
+
+    <!-- NAVEGACIÓN DE PANTALLAS -->
+    <nav class="screen-nav">
+      <button class="nav-btn active" data-screen="perfil">👤 Perfil</button>
+      <button class="nav-btn" data-screen="fotos">🖼️ Fotos</button>
+      <button class="nav-btn" data-screen="video">▶️ Video</button>
+      <button class="nav-btn" data-screen="web">🌐 Web</button>
+      <button class="nav-btn" data-screen="botones">🔘 Botones</button>
+      <button class="nav-btn" data-screen="inicio">🏠 Inicio</button>
+    </nav>
+
+    <!-- ÁREA DE PREVIEW -->
+    <section class="preview-area">
+
+      <!-- TELÉFONO -->
+      <div class="phone">
+        <div class="status-bar">
+          <span>9:41</span>
+          <span>▪ ▪ ▪ ■</span>
+        </div>
+        <div class="top-bar">
+          <span class="app-logo">News<span class="logo-accent">Flash</span></span>
+        </div>
+        <div class="main-area">
+
+          <!-- FRAGMENTO IZQUIERDO: MENÚ -->
+          <div class="left-frag" id="menuFragment">
+            <button class="menu-btn" data-target="perfil">
+              <span class="menu-icon">👤</span>
+              <span class="menu-label">Perfil</span>
+            </button>
+            <button class="menu-btn" data-target="fotos">
+              <span class="menu-icon">🖼️</span>
+              <span class="menu-label">Fotos</span>
+            </button>
+            <button class="menu-btn" data-target="video">
+              <span class="menu-icon">▶️</span>
+              <span class="menu-label">Video</span>
+            </button>
+            <button class="menu-btn" data-target="web">
+              <span class="menu-icon">🌐</span>
+              <span class="menu-label">Web</span>
+            </button>
+            <button class="menu-btn" data-target="botones">
+              <span class="menu-icon">🔘</span>
+              <span class="menu-label">Botones</span>
+            </button>
+          </div>
+
+          <!-- FRAGMENTO DERECHO: CONTENIDO -->
+          <div class="right-frag">
+
+            <!-- INICIO -->
+            <div class="content-section active" id="section-inicio">
+              <div class="empty-state">
+                <div class="empty-icon">📰</div>
+                <div class="empty-title">NewsFlash</div>
+                <div class="empty-sub">Selecciona una sección del menú para comenzar</div>
+              </div>
+            </div>
+
+            <!-- PERFIL -->
+            <div class="content-section" id="section-perfil">
+              <div class="section-header">Perfil</div>
+              <div class="profile-photo">YN</div>
+              <div class="profile-name">Yury Natalia G.</div>
+              <div class="profile-role">Periodista Digital</div>
+              <div class="info-block">
+                <div class="info-label">Estudios</div>
+                <div class="info-text">Especialización en Programación Móvil · Politécnico Grancolombiano (2025–2026)</div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Experiencia</div>
+                <div class="info-text">Redactora digital · 3 años · Cubrimiento de tecnología y ciencia</div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Idiomas</div>
+                <div class="info-text">Español (nativo) · Inglés (B2)</div>
+              </div>
+              <div class="info-block">
+                <div class="info-label">Intereses</div>
+                <div class="info-text">Tecnología · Innovación · Desarrollo móvil</div>
+              </div>
+            </div>
+
+            <!-- FOTOS -->
+            <div class="content-section" id="section-fotos">
+              <div class="section-header">Galería de Noticias</div>
+              <div class="photo-list" id="photoList">
+                <div class="photo-item" data-desc="La inteligencia artificial transforma las ciudades del futuro con sistemas autónomos de movilidad y gestión energética.">
+                  <div class="photo-thumb">🏙️</div>
+                  <div class="photo-info">
+                    <div class="photo-title">Ciudad inteligente</div>
+                    <div class="photo-sub">IA transforma urbes del futuro</div>
+                  </div>
+                </div>
+                <div class="photo-item" data-desc="La nueva misión tripulada a Marte está programada para 2026, con una tripulación internacional de 6 astronautas.">
+                  <div class="photo-thumb">🚀</div>
+                  <div class="photo-info">
+                    <div class="photo-title">Exploración espacial</div>
+                    <div class="photo-sub">Nueva misión a Marte en 2026</div>
+                  </div>
+                </div>
+                <div class="photo-item" data-desc="Proyecto amazónico de reforestación recupera más de 50.000 hectáreas en el primer semestre del año.">
+                  <div class="photo-thumb">🌿</div>
+                  <div class="photo-info">
+                    <div class="photo-title">Medio ambiente</div>
+                    <div class="photo-sub">Reforestación amazónica</div>
+                  </div>
+                </div>
+                <div class="photo-item" data-desc="Investigadores desarrollan vacuna de ARNm contra el cáncer de páncreas con resultados prometedores en fase III.">
+                  <div class="photo-thumb">💊</div>
+                  <div class="photo-info">
+                    <div class="photo-title">Salud global</div>
+                    <div class="photo-sub">Avances en medicina 2026</div>
+                  </div>
+                </div>
+                <div class="photo-item" data-desc="Android 16 ya está disponible con soporte nativo de inteligencia artificial y mejoras de privacidad.">
+                  <div class="photo-thumb">📱</div>
+                  <div class="photo-info">
+                    <div class="photo-title">Tecnología móvil</div>
+                    <div class="photo-sub">Android 16 ya disponible</div>
+                  </div>
+                </div>
+              </div>
+              <!-- Descripción al seleccionar -->
+              <div class="photo-desc-box" id="photoDescBox" style="display:none;">
+                <div class="desc-close" id="descClose">✕</div>
+                <div class="desc-text" id="photoDescText"></div>
+              </div>
+            </div>
+
+            <!-- VIDEO -->
+            <div class="content-section" id="section-video">
+              <div class="section-header">Video</div>
+              <div class="video-player" id="videoPlayer">
+                <div class="video-overlay"></div>
+                <button class="play-btn" id="playBtn">▶</button>
+              </div>
+              <div class="video-controls">
+                <button class="ctrl-btn" id="rewindBtn">⏮</button>
+                <button class="ctrl-btn" id="playPauseBtn">▶</button>
+                <button class="ctrl-btn" id="forwardBtn">⏭</button>
+                <div class="progress-bar">
+                  <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="time-label" id="timeLabel">0:00 / 3:24</span>
+              </div>
+              <div class="video-meta">
+                <div class="video-title">Noticias del día: Tecnología 2026</div>
+                <div class="video-desc">Resumen de los principales avances tecnológicos de la semana, con análisis de expertos del sector.</div>
+              </div>
+              <div class="divider"></div>
+              <div class="more-videos-label">Más videos</div>
+              <div class="photo-item">
+                <div class="photo-thumb">📺</div>
+                <div class="photo-info">
+                  <div class="photo-title">Economía global</div>
+                  <div class="photo-sub">2:45 · Ayer</div>
+                </div>
+              </div>
+              <div class="photo-item">
+                <div class="photo-thumb">🌍</div>
+                <div class="photo-info">
+                  <div class="photo-title">Política internacional</div>
+                  <div class="photo-sub">4:12 · Hace 2 días</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- WEB -->
+            <div class="content-section" id="section-web">
+              <div class="section-header">Visor Web</div>
+              <div class="url-bar">
+                <input class="url-input" id="urlInput" type="text" placeholder="https://www.eltiempo.com" />
+                <button class="go-btn" id="goBtn">IR</button>
+              </div>
+              <div class="webview-frame" id="webviewFrame">
+                <div class="webview-topbar">
+                  <div class="wb-dot red"></div>
+                  <div class="wb-dot yellow"></div>
+                  <div class="wb-dot green"></div>
+                  <span class="wb-url" id="wbUrlDisplay">eltiempo.com</span>
+                </div>
+                <div class="webview-content" id="webviewContent">
+                  <div class="web-placeholder">
+                    <div class="web-placeholder-icon">🌐</div>
+                    <div class="web-placeholder-text">Escribe una URL y presiona IR</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- BOTONES -->
+            <div class="content-section" id="section-botones">
+              <div class="section-header">Titulares</div>
+              <button class="news-btn" data-msg="Abriendo nota: IA diagnóstica enfermedades con 98% precisión">
+                <div class="btn-tag">🔬 Ciencia</div>
+                <div class="btn-title">IA diagnóstica enfermedades con 98% de precisión</div>
+                <div class="btn-time">Hace 30 min</div>
+              </button>
+              <button class="news-btn" data-msg="Abriendo nota: Cumbre climática define metas para 2030">
+                <div class="btn-tag">🌍 Internacional</div>
+                <div class="btn-title">Cumbre climática define metas para 2030</div>
+                <div class="btn-time">Hace 1 h</div>
+              </button>
+              <button class="news-btn" data-msg="Abriendo nota: Android 16 incluye soporte nativo de IA">
+                <div class="btn-tag">📱 Tecnología</div>
+                <div class="btn-title">Android 16 incluye soporte nativo de IA</div>
+                <div class="btn-time">Hace 2 h</div>
+              </button>
+              <button class="news-btn" data-msg="Abriendo nota: Colombia lidera crecimiento en startups">
+                <div class="btn-tag">💼 Economía</div>
+                <div class="btn-title">Colombia lidera crecimiento en startups latinoamericanas</div>
+                <div class="btn-time">Hace 3 h</div>
+              </button>
+              <button class="news-btn" data-msg="Abriendo nota: Récord histórico de energía solar">
+                <div class="btn-tag">⚡ Energía</div>
+                <div class="btn-title">Récord histórico de generación de energía solar en Colombia</div>
+                <div class="btn-time">Hace 4 h</div>
+              </button>
+              <!-- Toast de respuesta -->
+              <div class="toast" id="toast"></div>
+            </div>
+
+          </div><!-- /right-frag -->
+        </div><!-- /main-area -->
+      </div><!-- /phone -->
+
+      <!-- PANEL DE INFO A LA DERECHA DEL TELÉFONO -->
+      <aside class="info-panel">
+        <h3 class="info-panel-title">Arquitectura</h3>
+        <div class="arch-item">
+          <span class="arch-icon">📐</span>
+          <div>
+            <strong>Layout principal</strong>
+            <p>LinearLayout horizontal · FragmentContainerView izquierdo (weight=1) y derecho (weight=2.5)</p>
+          </div>
+        </div>
+        <div class="arch-item">
+          <span class="arch-icon">🧩</span>
+          <div>
+            <strong>Fragmentos</strong>
+            <p>MenuFragment, ProfileFragment, PhotosFragment, VideoFragment, WebFragment, ButtonsFragment</p>
+          </div>
+        </div>
+        <div class="arch-item">
+          <span class="arch-icon">🔗</span>
+          <div>
+            <strong>Comunicación</strong>
+            <p>Interfaz OnOptionClickListener · MainActivity gestiona reemplazos con supportFragmentManager</p>
+          </div>
+        </div>
+        <div class="arch-item">
+          <span class="arch-icon">🌐</span>
+          <div>
+            <strong>Web</strong>
+            <p>WebView + EditText para URL · Permiso INTERNET en AndroidManifest.xml</p>
+          </div>
+        </div>
+        <div class="arch-item">
+          <span class="arch-icon">▶️</span>
+          <div>
+            <strong>Video</strong>
+            <p>VideoView con MediaController nativo de Android</p>
+          </div>
+        </div>
+        <div class="arch-item">
+          <span class="arch-icon">🖼️</span>
+          <div>
+            <strong>Fotos</strong>
+            <p>RecyclerView con scroll vertical · ImageView + TextView por ítem de lista</p>
+          </div>
+        </div>
+
+        <div class="screen-label-box">
+          <p class="screen-label-title">Pantalla activa</p>
+          <p class="screen-label-value" id="activeScreenLabel">Inicio</p>
+        </div>
+      </aside>
+
+    </section><!-- /preview-area -->
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+      <p>NewsFlash · Grupo HPMB01-G11 · Herramientas de Programación Móvil I · Politécnico Grancolombiano · 2026</p>
+    </footer>
+
+  </div><!-- /page -->
+
+  <script src="js/app.js"></script>
+</body>
+</html>
